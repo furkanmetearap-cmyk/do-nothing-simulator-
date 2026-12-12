@@ -1,2 +1,3 @@
 # do-nothing-simulator-
-a game where all you do is nothing
+hi welcome to do nothing simulator
+all you do is do nothing
